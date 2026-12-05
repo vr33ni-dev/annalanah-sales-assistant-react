@@ -26,8 +26,13 @@ import { useMe } from "@/auth/useAuth"; // <-- add this
 import NLQConsole from "./pages/NLQConsole";
 import Settings from "./pages/Settings";
 import DataExport from "./pages/DataExport";
+import type { Me } from "@/auth/useAuth";
+import { installBugDropPrefill } from "@/lib/bugdrop";
 
 const queryClient = new QueryClient();
+
+// Feedback widget: prefill name/email from the cached /me query.
+installBugDropPrefill(() => queryClient.getQueryData<Me | null>(["me"]));
 
 /** Public-only guard: if already authed, bounce to the app */
 function PublicOnly({ children }: { children: JSX.Element }) {

@@ -122,7 +122,10 @@ export function StageParticipantsDialog({ stage }: Props) {
                   <TableCell className="font-medium">{p.name}</TableCell>
 
                   <TableCell>
-                    <div className="flex flex-col gap-0.5 text-sm text-muted-foreground">
+                    <div
+                      className="flex flex-col gap-0.5 text-sm text-muted-foreground"
+                      data-bugdrop-mask
+                    >
                       {p.email && (
                         <span className="flex items-center gap-1">
                           <Mail className="w-3 h-3" />
