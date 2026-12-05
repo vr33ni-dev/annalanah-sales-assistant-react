@@ -80,7 +80,10 @@ export function LeadSearch({ onSelectLead, selectedLeadId }: LeadSearchProps) {
                   <UserPlus className="w-4 h-4 text-primary" />
                   {selectedLead.name}
                   {selectedLead.email && (
-                    <span className="text-muted-foreground text-xs">
+                    <span
+                      className="text-muted-foreground text-xs"
+                      data-bugdrop-mask
+                    >
                       ({selectedLead.email})
                     </span>
                   )}

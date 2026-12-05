@@ -130,6 +130,7 @@ export function ParticipantForm({
                   <Label className="text-xs">Email</Label>
                   <Input
                     placeholder="Email"
+                    data-bugdrop-mask
                     type="email"
                     value={participant.email}
                     onChange={(e) =>
@@ -152,6 +153,7 @@ export function ParticipantForm({
 
                 <Input
                   placeholder="Telefon"
+                  data-bugdrop-mask
                   type="tel"
                   value={participant.phone}
                   onChange={(e) =>

@@ -19,5 +19,20 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <!-- BugDrop feedback widget: reports go to the private repo annalanah-feedback.
+         Must stay a plain script (no async/defer). window.getBugDropPrefill is set in src/lib/bugdrop.ts.
+         data-button="false": no floating button; FeedbackButton in the top bar opens it. -->
+    <script
+      src="https://bugdrop.neonwatty.workers.dev/widget.v1.64.0.js"
+      data-repo="vr33ni-dev/annalanah-feedback"
+      data-locale="de"
+      data-app-version="__APP_VERSION__"
+      data-send-console-logs="true"
+      data-button="false"
+      data-screenshot="optional"
+      data-show-name="true"
+      data-show-email="true"
+      data-prefill-provider="getBugDropPrefill"
+    ></script>
   </body>
 </html>

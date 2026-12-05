@@ -1,6 +1,7 @@
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { AppSidebar } from "@/components/AppSidebar";
 import UserMenu from "./UserMenu";
+import FeedbackButton from "./FeedbackButton";
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -16,6 +17,7 @@ export function Layout({ children }: LayoutProps) {
           <header className="h-14 border-b border-card-border bg-card flex items-center px-4 gap-4">
             <SidebarTrigger />
             <div className="flex-1" />
+            <FeedbackButton />
             <UserMenu />
           </header>
           {/* Main Content */}

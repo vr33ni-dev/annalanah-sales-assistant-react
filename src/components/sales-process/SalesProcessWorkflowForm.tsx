@@ -252,6 +252,7 @@ export function SalesProcessWorkflowForm({
               <Label htmlFor="email">Email *</Label>
               <Input
                 id="email"
+                data-bugdrop-mask
                 type="email"
                 value={formData.email}
                 onChange={(e) => {
@@ -270,6 +271,7 @@ export function SalesProcessWorkflowForm({
               <Label htmlFor="phone">Telefon</Label>
               <Input
                 id="phone"
+                data-bugdrop-mask
                 value={formData.phone}
                 onChange={(e) => {
                   setFormData({ ...formData, phone: e.target.value });
@@ -782,6 +784,7 @@ export function SalesProcessWorkflowForm({
               <Label htmlFor="email-zweit">Email *</Label>
               <Input
                 id="email-zweit"
+                data-bugdrop-mask
                 type="email"
                 value={formData.email}
                 onChange={(e) => {
@@ -800,6 +803,7 @@ export function SalesProcessWorkflowForm({
               <Label htmlFor="phone-zweit">Telefon</Label>
               <Input
                 id="phone-zweit"
+                data-bugdrop-mask
                 value={formData.phone}
                 onChange={(e) => {
                   setFormData({ ...formData, phone: e.target.value });
